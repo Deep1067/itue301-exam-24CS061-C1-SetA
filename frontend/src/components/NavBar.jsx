@@ -24,10 +24,7 @@ export default function NavBar() {
           </>
         )}
         {token && role === 'agent' && (
-          <>
-            <Link to="/agent">Agent Panel</Link>
-            <Link to="/my-parcels">My Parcels</Link>
-          </>
+          <Link to="/agent">Agent Panel</Link>
         )}
         {token && (
           <div className="navbar-user">
